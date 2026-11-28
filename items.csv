@@ -1,0 +1,13 @@
+id,kind,item,category,color,location,date,keywords,status
+1,lost,black wallet,wallet,black,library,2026-09-20,black wallet leather brown card,returned
+2,lost,water bottle,bottle,blue,cafeteria,2026-09-25,bottle sport,open
+3,lost,earphones case,electronics,white,library,2026-10-02,earphones case,open
+4,found,steel bottle,bottle,silver,cafeteria,2026-09-26,bottle sport steel,open
+5,found,black leather wallet,wallet,black,library,2026-09-21,black leather wallet brown card zip metal,returned
+6,found,earbuds case,electronics,white,hostel,2026-10-03,earphones case white,open
+7,found,calculator,electronics,grey,sports complex,2026-10-03,casio scientific,open
+8,lost,id card,id card,white,hostel,2026-09-15,id card student,returned
+9,found,id card,id card,white,hostel,2026-09-16,id card student,returned
+10,lost,notebook,notebook,blue,library,2026-10-15,notebook maths,open
+11,lost,keys,keys,silver,hostel,2026-10-20,keys,open
+12,found,umbrella,umbrella,green,library,2026-10-22,umbrella green,open
